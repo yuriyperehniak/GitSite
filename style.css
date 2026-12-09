@@ -14,6 +14,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #3E2F24;
+    background-color: #C19A6B;
+    border-radius: 5px;
 }
 
 .products {
