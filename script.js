@@ -5,9 +5,10 @@ fetch(db_url)
     .then(response => response.json())
     .then(data => {
         console.log(data)
-        let products.forEach(product => {
+        let products = data.products;
+        products.forEach(product => {
             let productCard = document.createElement("div")
-            productCard.classlist.add("product-card")
+            productCard.classList.add("product-card")
             productCard.innerHTML = `
                 <img src="${product.image}" alt="${product.name}">
                 <h3>${product.name}</h3>
