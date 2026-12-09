@@ -14,9 +14,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: monospace;
     color: #3E2F24;
     background-color: #C19A6B;
+    font-size: 100px;
     border-radius: 5px;
 }
 
