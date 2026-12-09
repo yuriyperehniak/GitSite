@@ -24,3 +24,8 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(100px, 1fr));
 }
+
+.cart {
+    height: 200px;
+    width: 200px;
+}
