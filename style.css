@@ -1,11 +1,13 @@
 * {
+    font-family: monospace;
+    color: #8E5A33;
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
 body {
-    background-color: #EADCC8;
+    background-color: #FBF3E4;
 }
 
 .container {
@@ -18,10 +20,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: monospace;
-    color: #3E2F24;
     font-size: 60px;
-    background-color: #C19A6B;
+    background-color: #F0D9B5;
     border-radius: 20px;
     margin-top: 10px 0px;
 }
