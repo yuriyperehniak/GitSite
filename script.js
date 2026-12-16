@@ -14,7 +14,7 @@ fetch(db_url)
                 <img src="${product.photo_url}" alt="${product.name}">
                 <p>Price: ${product.price}</p>
                 <p>${product.description}</p>
-                <a href="#">Seller Profile</a>
+                <a href="userProfile.html?id=${product.id}">Seller Profile</a>
             `
             productDiv.appendChild(productCard)
 
