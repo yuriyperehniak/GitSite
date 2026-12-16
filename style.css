@@ -14,7 +14,7 @@ body {
 }
 
 .head {
-    padding: 5px;
+    padding: 10px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -22,7 +22,8 @@ body {
     color: #3E2F24;
     font-size: 60px;
     background-color: #C19A6B;
-    border-radius: 5px;
+    border-radius: 20px;
+    margin-top: 10px 0px;
 }
 
 .products {
@@ -32,8 +33,7 @@ body {
 }
 
 .cart {
-    height: 150px;
-    width: 150px;
+    width:   80px;
 }
 
 img {
