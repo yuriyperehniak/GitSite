@@ -1,15 +1,17 @@
 * {
-    background-color: #EADCC8;
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+body {
+    background-color: #EADCC8;
+
+}
+
 .container {
     max-width: 90%;
     margin: 0 auto;
-    background-color: #C19A6B;
-    border-radius: 5px;
 }
 
 .head {
@@ -19,6 +21,8 @@
     font-family: monospace;
     color: #3E2F24;
     font-size: 60px;
+    background-color: #C19A6B;
+    border-radius: 5px;
 }
 
 .products {
@@ -30,3 +34,9 @@
     height: 150px;
     width: 150px;
 }
+
+img {
+    height: 250px;
+    width: 250px;
+}
+
