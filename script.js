@@ -10,10 +10,11 @@ fetch(db_url)
             let productCard = document.createElement("div")
             productCard.classList.add("product-card")
             productCard.innerHTML = `
-                <img src="${product.photo_url}" alt="${product.name}">
                 <h3>${product.name}</h3>
-                <p>${product.description}</p>
+                <img src="${product.photo_url}" alt="${product.name}">
                 <p>Price: ${product.price}</p>
+                <p>${product.description}</p>
+                <a href="#">Seller Profile</a>
             `
             productDiv.appendChild(productCard)
 
