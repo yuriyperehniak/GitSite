@@ -6,6 +6,6 @@ alert(id)
 fetch(db_url)
     .then(response => response.json())
     .then(data => {
-        let user = data.users.find(user => user.id === id)
+        let user = data.users.find(user => user.id == id)
         console.log(user);
     });
