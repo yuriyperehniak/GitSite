@@ -28,15 +28,20 @@ body {
 .products {
     display: grid;
     grid-template-columns: repeat(3, minmax(100px, 1fr));
+    gap: 16px;
 }
+
+img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
 
 .cart {
     height: 150px;
     width: 150px;
 }
 
-img {
-    height: 250px;
-    width: 250px;
-}
 
