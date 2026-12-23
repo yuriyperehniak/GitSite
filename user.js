@@ -14,4 +14,18 @@ fetch(db_url)
             <img src="${user.photo_url}" alt="${user.name}">
             <p>Balance: ${user.balance}</p>
         `;
-    });
+   let user_products = data.products.filter(product => product.id == id);
+   let userProductsDiv = document.querySelector("#user-products");
+   user_products.forEach(product => {
+    let productCard = document.createElement("div")
+    productCard.classList.add("product-card")
+    productCard.innerHTML = `
+        <h3>${product.name}</h3>
+        <img src="${product.photo_url}" alt="${product.name}">
+        <p>Price: ${product.price}</p>
+        <p>${product.description}</p>
+        <a href="userProfile.html?id=${product.id}">Seller Profile</a>
+    `
+    userProductsDiv.appendChild(productCard)
+})
+});
