@@ -15,9 +15,16 @@ fetch(db_url)
                 <p>Price: ${product.price}</p>
                 <p>${product.description}</p>
                 <a href="userProfile.html?id=${product.seller_id}">Seller Profile</a>
+                <button class="buy-button" onclick="buyProduct("${product.id}")">Buy</button>
             `
             productDiv.appendChild(productCard)
 
         })
     })
+function openCart() {
 
+}
+
+function butProduct(productId) {
+
+}
