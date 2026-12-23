@@ -22,7 +22,7 @@ fetch(db_url)
         })
     })
 function openCart() {
-
+    document.getElementById("cart-products").classList.toggle("hide");
 }
 
 function butProduct(productId) {
