@@ -11,12 +11,16 @@
         <div class="head">
             <h1>Products Market</h1>
             
-            <div class="cart">
-                <a href="">
-                    <img src="img/cart.png" alt="cart">
-                </a>
-            </div>
+             <div class="cart">
+        <button id="cart-button" onclick="openCart()">
+            <img src="img/cart.png" alt="cart">
+        </button>
+
+        <div id="cart-products" class="hide">
+            Cart is empty
         </div>
+    </div>
+</div>
 
 
         <div class="products"></div>
