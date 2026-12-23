@@ -21,4 +21,10 @@ fetch(db_url)
 
         })
     })
+function openCart() {
 
+}
+
+function butProduct(productId) {
+
+}
